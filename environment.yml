@@ -1,0 +1,39 @@
+name: dataShield
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - r-base
+  - r-aggregation
+  - r-desctools
+  - r-devtools
+  - r-dplyr
+  - r-fields
+  - r-gamlss
+  - r-gamlss.dist
+  - r-gridextra
+  - r-haven
+  - r-interp
+  - r-knitr
+  - r-labelled
+  - r-languageserver
+  - r-lme4
+  - r-lubridate
+  - r-meta
+  - r-metafor
+  - r-mice
+  - r-polycor
+  - r-purrrlyr
+  - r-rann
+  - r-readr
+  - r-reshape2
+  - r-rly
+  - r-rmarkdown
+  - r-styler
+  - r-survival
+  - r-survminer
+  - r-testthat
+  - r-tinytex
+  - r-urltools
+  - r-vgam
+
