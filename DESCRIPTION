@@ -1,6 +1,6 @@
 Package: dsFedSurvClient
 Title: DataSHIELD Client-Side Functions for Federated Survival Analysis
-Version: 0.1.0
+Version: 1.0.0
 Authors@R:
     person("Ali", "Farnudi", email = "farnudia@iarc.who.int", role = c("aut", "cre"))
 Description: Provides client-side functions for conducting federated survival
@@ -10,7 +10,7 @@ Description: Provides client-side functions for conducting federated survival
 License: GPL-3
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 8.0.0
+RoxygenNote: 7.3.3
 Imports:
     cli,
     DSI,
